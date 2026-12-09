@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Thanks for Registering</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Same Bootstrap 3 setup as the form page -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <div class="jumbotron text-center">
+    <h1>Thanks for Registering!</h1>
+    <p>This page received your form. Here is what was sent:</p>
+  </div>
+
+  <!-- The script below reads the querystring out of the address bar -->
+  <!-- and lists each answer in the table. -->
+  <table class="table table-striped">
+    <tr>
+      <th>Field</th>
+      <th>What you entered</th>
+    </tr>
+    <tbody id="answers">
+    </tbody>
+  </table>
+
+  <p><a href="index.html" class="btn btn-default">Back to the form</a></p>
+  <p><small>With GET, the answers travel in the address bar, like this: formtarget.html?fname=Travis&amp;lname=Crist. With POST, the same answers would be sent hidden, and this table would be empty.</small></p>
+</div>
+
+<script>
+// Get everything after the ? in the address bar
+var query = window.location.search.substring(1);
+var table = document.getElementById("answers");
+
+// If nothing was sent, say so
+if (query === "") {
+  table.innerHTML = "<tr><td colspan='2'>Nothing was sent. Try submitting the form with method set to GET.</td></tr>";
+} else {
+// Split the querystring into one piece per answer
+var pairs = query.split("&");
+for (var i = 0; i < pairs.length; i++) {
+  var parts = pairs[i].split("=");
+  var name = decodeURIComponent(parts[0]);
+  var value = decodeURIComponent(parts[1].replace(/\+/g, " "));
+  var row = document.createElement("tr");
+  row.innerHTML = "<td>" + name + "</td><td>" + value + "</td>";
+  table.appendChild(row);
+}
+}
+</script>
+
+</body>
+</html>
