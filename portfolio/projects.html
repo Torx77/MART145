@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Travis Crist Portfolio</title>
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<header>
+<div class="site-title">Travis Crist</div>
+<p class="tagline">MART 145 Web Design Portfolio</p>
+<nav>
+<ul class="nav">
+<li><a href="index.html">Home</a></li>
+<li class="dropdown">
+<a href="projects.html">Projects</a>
+<ul class="dropdown-content">
+<li><a href="../fivepagews/index.html">5-Page Website</a></li>
+<li><a href="../bootstrapws/index.html">Bootstrap Website</a></li>
+<li><a href="imagery.html">Imagery Examples</a></li>
+</ul>
+</li>
+<li><a href="imagery.html">Imagery</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<h1>My Projects</h1>
+
+<p>Each project below explains what the assignment required, how I met those
+requirements, and what I learned along the way.</p>
+
+<h2 id="fivepage">5-Page Website</h2>
+<p><strong>What was required:</strong> a complete website of five linked pages,
+hand-coded in HTML with styling in an external CSS file, published on GitHub
+Pages.</p>
+<p><strong>How I met it:</strong> I built Home, About, Projects, Gallery, and
+Contact pages that share a dark-green navigation bar from one stylesheet,
+mystyle.css. The pages cover who I am, my tech and community work, my vehicles,
+and a photo gallery. Later in the course I reorganized the whole repository so
+this site lives in its own folder, fivepagews, next to my other projects.</p>
+<p><strong>What I learned:</strong> how HTML pages are structured, how relative
+links connect pages and folders, how CSS selectors style a whole site from one
+file, and how to publish and update a site with GitHub Pages.</p>
+<p><a href="../fivepagews/index.html">Visit the 5-Page Website</a></p>
+
+<h2 id="bootstrap">Bootstrap Website</h2>
+<p><strong>What was required:</strong> work through the W3Schools Bootstrap 3
+tutorial, download one of its themes, study the code, and change it into my own
+website. A separate forms assignment asked for a registration form that sends its
+data to another page.</p>
+<p><strong>How I met it:</strong> I chose the Simply Me theme and rebuilt it with
+my own dark-green color scheme, my photo, and my own biography. I added a
+registration form that submits with the GET method, so the answers appear in the
+URL and in a results table on the target page &mdash; a clear demonstration of
+how form data travels. The site lives in its own folder, bootstrapws.</p>
+<p><strong>What I learned:</strong> how a CSS framework's grid and classes make a
+page responsive, how to read and modify someone else's code instead of starting
+from zero, and the difference between GET and POST when a form sends data.</p>
+<p><a href="../bootstrapws/index.html">Visit the Bootstrap Website</a></p>
+
+<h2 id="imagery">Imagery Examples</h2>
+<p><strong>What was required:</strong> add several images to my website, with every
+image resized before it was uploaded and no sizing done in the HTML.</p>
+<p><strong>How I met it:</strong> I resized photos in Pixlr and placed a fresh
+image on the Home, About, and Projects pages instead of reusing the same picture.
+When Pixlr's free saves ran out for the day, I resized the last photo in Windows
+Photos instead, so the assignment still got finished.</p>
+<p><strong>What I learned:</strong> the size an image displays at and the size of
+the file are two different things. Resizing first keeps pages loading fast, and
+squeezing a big photo down with HTML attributes only hides the problem.</p>
+<p><a href="imagery.html">See the imagery examples</a></p>
+
+<h2 id="new">Something New: Dropdown Navigation</h2>
+<p><strong>What is new in this portfolio:</strong> the dropdown navigation menu in
+the header of every portfolio page. Hover over <strong>Projects</strong> and a
+submenu drops down with links to each project. I had never built a dropdown menu
+before this assignment.</p>
+<p><strong>How I built it:</strong> the menu is a list nested inside another list
+item. The submenu is hidden by default in the external stylesheet, and a CSS
+:hover rule reveals it when the mouse is over the Projects item. It is pure CSS
+&mdash; no JavaScript and no inline styles.</p>
+<p><strong>What I learned:</strong> how nested lists create menu structure, how
+the :hover pseudo-class reacts to the mouse, and how absolute positioning places
+the submenu under its parent item.</p>
+
+</main>
+
+<footer>
+<p>Travis Crist &mdash; MART 145 Web Design, Montana Tech</p>
+</footer>
+
+</body>
+</html>
